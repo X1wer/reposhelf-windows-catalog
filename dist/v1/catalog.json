@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "platform": "windows",
+  "catalogSerial": 1,
+  "generatedAt": "2026-12-21T18:59:16Z",
+  "expiresAt": "2027-03-21T18:59:16Z",
+  "apps": [
+    {
+      "id": "notepad-plus-plus",
+      "name": "Notepad++",
+      "source": {
+        "provider": "github",
+        "repository": "notepad-plus-plus/notepad-plus-plus",
+        "repositoryId": 33014811
+      },
+      "summary": {
+        "en": "A fast, free editor for text files and source code.",
+        "hu": "Gyors, ingyenes szerkesztő szöveges fájlokhoz és forráskódhoz."
+      },
+      "keywords": [
+        "text editor",
+        "notepad",
+        "code editor",
+        "editor",
+        "programming",
+        "npp",
+        "szövegszerkesztő",
+        "jegyzettömb",
+        "kódszerkesztő",
+        "programozás"
+      ],
+      "category": "productivity",
+      "assetFilter": "^npp\\.[0-9.]+\\.portable\\.(?:x64|arm64)\\.zip$",
+      "installType": "portable",
+      "executable": "notepad++.exe",
+      "signers": [
+        {
+          "cn": "NOTEPAD++",
+          "o": "NOTEPAD++"
+        }
+      ],
+      "iconSha256": "b962ec51ee4bf0d2ff27fd438f6d650bc60170f6c6d015db731fd3297d9b3c44"
+    },
+    {
+      "id": "ytdlp-studio",
+      "name": "YTDLP Studio",
+      "source": {
+        "provider": "github",
+        "repository": "X1wer/YTDLP-Studio",
+        "repositoryId": 1450924279
+      },
+      "summary": {
+        "en": "Download videos, music and subtitles with a simple interface.",
+        "hu": "Videók, zenék és feliratok letöltése egyszerű felülettel."
+      },
+      "keywords": [
+        "yt-dlp",
+        "video downloader",
+        "youtube",
+        "audio",
+        "subtitles",
+        "playlist",
+        "videóletöltő",
+        "zene",
+        "felirat",
+        "lejátszási lista"
+      ],
+      "category": "multimedia",
+      "assetFilter": "^YTDLPStudio-[0-9.]+-Windows-x64-portable\\.zip$",
+      "installType": "portable",
+      "executable": "YTDLPStudio.exe",
+      "iconSha256": "c70755ea8f0e84434061274dde02bc36c2b9e2aaf71d7b2668b7ba84fd0f561d"
+    }
+  ]
+}

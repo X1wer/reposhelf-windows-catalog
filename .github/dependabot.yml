@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 RepoShelf contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Updates only the pinned commit SHAs of the GitHub Actions (the tools use the Python standard library only).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

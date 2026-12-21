@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 RepoShelf contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Catalog validation (docs/SUBMISSION.md). Runs on every pull request and on the main branch.
+# - Read-only permissions, no secrets; `pull_request` (not `pull_request_target`), so foreign code gets no rights.
+# - The action is pinned to a commit SHA (the version is in the comment); update only with a verified SHA.
+# - No network (GitHub API) access: the repository's availability is checked by the human review.
+# - WARNING: a pull request runs with its own (possibly modified) validator and workflow. A green check therefore
+#   only means something if the pull request touches nothing but apps/ (and icons/); every other change needs a
+#   line-by-line review (docs/SUBMISSION.md, "Human review").
+name: Catalog validation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Tests of the validation tools
+        run: python3 -I -m unittest discover -s tools
+
+      # The signature is mandatory on pull requests too: a submission only changes apps/ (and icons/), so the
+      # existing dist and its signature stay valid. A pull request that replaces dist or deletes the signature fails here.
+      - name: Entries, contradictions, dist and signature
+        run: python3 -I tools/validate_catalog.py --require-signature

@@ -1,0 +1,35 @@
+{
+  "id": "notepad-plus-plus",
+  "name": "Notepad++",
+  "source": {
+    "provider": "github",
+    "repository": "notepad-plus-plus/notepad-plus-plus",
+    "repositoryId": 33014811
+  },
+  "summary": {
+    "en": "A fast, free editor for text files and source code.",
+    "hu": "Gyors, ingyenes szerkesztő szöveges fájlokhoz és forráskódhoz."
+  },
+  "keywords": [
+    "text editor",
+    "notepad",
+    "code editor",
+    "editor",
+    "programming",
+    "npp",
+    "szövegszerkesztő",
+    "jegyzettömb",
+    "kódszerkesztő",
+    "programozás"
+  ],
+  "category": "productivity",
+  "assetFilter": "^npp\\.[0-9.]+\\.portable\\.(?:x64|arm64)\\.zip$",
+  "installType": "portable",
+  "executable": "notepad++.exe",
+  "signers": [
+    {
+      "cn": "NOTEPAD++",
+      "o": "NOTEPAD++"
+    }
+  ]
+}

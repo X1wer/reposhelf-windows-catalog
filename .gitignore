@@ -1,0 +1,43 @@
+# SPDX-FileCopyrightText: 2026 RepoShelf contributors
+# SPDX-License-Identifier: Apache-2.0
+
+# --- Tools / dependencies ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+build/
+# dist/ is the published (signed) catalog, so it is version-controlled: do NOT exclude it.
+
+# --- Signing keys, passphrases, secrets (never in the repository; only the PUBLIC key may be committed) ---
+*.key
+*.sec
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.dpapi
+*.pass
+*.passphrase
+secrets/
+.env
+.env.*
+
+# The tests generate their keys at run time in a temporary folder: no key file may be committed from any folder.
+
+# --- IDE / OS / temporary ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.swp

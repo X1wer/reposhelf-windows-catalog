@@ -1,0 +1,29 @@
+{
+  "id": "ytdlp-studio",
+  "name": "YTDLP Studio",
+  "source": {
+    "provider": "github",
+    "repository": "X1wer/YTDLP-Studio",
+    "repositoryId": 1450924279
+  },
+  "summary": {
+    "en": "Download videos, music and subtitles with a simple interface.",
+    "hu": "Videók, zenék és feliratok letöltése egyszerű felülettel."
+  },
+  "keywords": [
+    "yt-dlp",
+    "video downloader",
+    "youtube",
+    "audio",
+    "subtitles",
+    "playlist",
+    "videóletöltő",
+    "zene",
+    "felirat",
+    "lejátszási lista"
+  ],
+  "category": "multimedia",
+  "assetFilter": "^YTDLPStudio-[0-9.]+-Windows-x64-portable\\.zip$",
+  "installType": "portable",
+  "executable": "YTDLPStudio.exe"
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RepoShelf Windows catalog entry (schemaVersion 1)",
+  "description": "One app's entry (apps/<id>.json). Documentation only: tools/build_catalog.py is authoritative (see docs/SCHEMA.md). JSON Schema counts lengths in code points; the validator counts UTF-16 code units, rejects unsafe text (Unicode categories Cc, Cf, Cs, Co, Cn, Zl, Zp; leading or trailing white space) and compares keywords ignoring case.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "source", "category"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{1,63}$",
+      "not": { "pattern": "^(con|prn|aux|nul|com[0-9]|lpt[0-9])(\\.|$)" },
+      "description": "Stable, unique catalog ID, equal to the file name; also the app's folder name on the user's computer. The part before the first '.' is not a Windows reserved device name. Cannot change after publication."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "Displayed name, search, Start menu shortcut name. Safe text."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "repository"],
+      "properties": {
+        "provider": { "enum": ["github"] },
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9._-]{1,100}$",
+          "not": { "pattern": "^[^/]*--|-/|/\\.{1,2}$" },
+          "description": "owner/name (not a URL). The owner has no '--' and no trailing '-'; the name is not '.' or '..'."
+        },
+        "repositoryId": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740992,
+          "description": "GitHub's permanent repository ID. Clients refuse to install or update from a repository with a different ID under the same name."
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 10,
+      "propertyNames": { "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$" },
+      "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 200 },
+      "description": "A one-sentence description written for this catalog, by language (en, hu, pt-BR ...). Safe text."
+    },
+    "keywords": {
+      "type": "array",
+      "maxItems": 30,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "description": "Search keywords. Safe text; no duplicates, compared ignoring case."
+    },
+    "category": {
+      "enum": ["communication", "development", "education", "games", "graphics", "internet", "maps", "multimedia",
+               "productivity", "reading", "science", "security", "system", "utilities", "other"]
+    },
+    "assetFilter": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[ -~]+$",
+      "description": "A restricted regular expression (bounded running time, see docs/SCHEMA.md) that selects the candidate release files by file name."
+    },
+    "installType": {
+      "enum": ["portable", "msix", "msi", "exe"],
+      "description": "Only release files of this type are considered. Without it, the client prefers portable, then msix, msi, exe."
+    },
+    "executable": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^(?:[^<>:\"/\\\\|?*\\u0000-\\u001f]+/)*[^<>:\"/\\\\|?*\\u0000-\\u001f]*\\.[eE][xX][eE]$",
+      "not": { "pattern": "[. ](/|$)" },
+      "description": "The main program inside a portable package: a relative path with '/' separators; no segment is '.' or '..' or ends with a dot or a space. Only allowed when installType is absent or portable."
+    },
+    "signers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cn"],
+        "properties": {
+          "cn": { "type": "string", "minLength": 1, "maxLength": 200, "description": "Exact Common Name of the Authenticode signing certificate." },
+          "o": { "type": "string", "minLength": 1, "maxLength": 200, "description": "Exact Organization of the signing certificate (optional)." }
+        }
+      },
+      "description": "Expected Authenticode publishers of the main file (valid signature chaining to a root trusted by Windows). Safe text."
+    },
+    "signingCertSha256": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+      "description": "Expected SHA-256 fingerprint(s) of the signing certificate (DER), lower-case hex without separators."
+    },
+    "iconSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "Built catalog (dist) only: the SHA-256 of icons/<id>.png, computed by build_catalog.py. Rejected in apps/*.json."
+    }
+  },
+  "allOf": [
+    {
+      "if": { "required": ["executable"] },
+      "then": { "properties": { "installType": { "const": "portable" } } }
+    }
+  ]
+}

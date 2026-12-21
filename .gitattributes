@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 RepoShelf contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# The signed catalog files are stored byte-exact with LF line endings on every platform, so that verifying the
+# signature does not depend on git's line-ending conversion.
+* text=auto eol=lf
+*.png binary
+*.sig binary
