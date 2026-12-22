@@ -1,0 +1,32 @@
+{
+  "id": "pdf-ezermester",
+  "name": "PDF Ezermester",
+  "source": {
+    "provider": "github",
+    "repository": "X1wer/PDF-Ezermester-Windows",
+    "repositoryId": 1507471744
+  },
+  "summary": {
+    "en": "Offline PDF toolbox: images and Office files to PDF, merge, split, sign.",
+    "hu": "PDF-eszköztár internet nélkül: képből, Wordből, Excelből PDF, egyesítés, szétvágás, aláírás."
+  },
+  "keywords": [
+    "pdf",
+    "pdf editor",
+    "merge",
+    "split",
+    "signature",
+    "watermark",
+    "word",
+    "excel",
+    "powerpoint",
+    "egyesítés",
+    "szétvágás",
+    "aláírás",
+    "vízjel"
+  ],
+  "category": "utilities",
+  "assetFilter": "^PdfEzermester-[0-9.]+-Windows-x64-portable\\.zip$",
+  "installType": "portable",
+  "executable": "PdfEzermester.exe"
+}
