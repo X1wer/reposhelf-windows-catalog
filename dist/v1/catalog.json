@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "catalogSerial": 3,
-  "generatedAt": "2026-12-22T17:15:34Z",
-  "expiresAt": "2027-03-22T17:15:34Z",
+  "catalogSerial": 4,
+  "generatedAt": "2026-12-22T19:11:25Z",
+  "expiresAt": "2027-03-22T19:11:25Z",
   "apps": [
     {
       "id": "notepad-plus-plus",
@@ -40,6 +40,42 @@
         }
       ],
       "iconSha256": "b962ec51ee4bf0d2ff27fd438f6d650bc60170f6c6d015db731fd3297d9b3c44"
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "source": {
+        "provider": "github",
+        "repository": "obsproject/obs-studio",
+        "repositoryId": 13233158
+      },
+      "summary": {
+        "en": "Record your screen, camera and sound to a video file, or stream them live on the internet.",
+        "hu": "Képernyő, kamera és hang felvétele videófájlba, vagy élő közvetítése az interneten."
+      },
+      "keywords": [
+        "screen recorder",
+        "screen recording",
+        "live streaming",
+        "webcam",
+        "obs",
+        "képernyőfelvevő",
+        "képernyőfelvétel",
+        "képernyővideó",
+        "élő közvetítés",
+        "kamera"
+      ],
+      "category": "multimedia",
+      "assetFilter": "^OBS-Studio-[0-9.]+-Windows-(?:x64|arm64)\\.zip$",
+      "installType": "portable",
+      "executable": "bin/64bit/obs64.exe",
+      "signers": [
+        {
+          "cn": "OBS Project, LLC",
+          "o": "OBS Project, LLC"
+        }
+      ],
+      "iconSha256": "b56657342921cefcb7aac7f9ac34def73974ade8bbd49e60c8e1230863fe307b"
     },
     {
       "id": "pdf-ezermester",

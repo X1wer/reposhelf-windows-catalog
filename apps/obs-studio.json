@@ -1,0 +1,35 @@
+{
+  "id": "obs-studio",
+  "name": "OBS Studio",
+  "source": {
+    "provider": "github",
+    "repository": "obsproject/obs-studio",
+    "repositoryId": 13233158
+  },
+  "summary": {
+    "en": "Record your screen, camera and sound to a video file, or stream them live on the internet.",
+    "hu": "Képernyő, kamera és hang felvétele videófájlba, vagy élő közvetítése az interneten."
+  },
+  "keywords": [
+    "screen recorder",
+    "screen recording",
+    "live streaming",
+    "webcam",
+    "obs",
+    "képernyőfelvevő",
+    "képernyőfelvétel",
+    "képernyővideó",
+    "élő közvetítés",
+    "kamera"
+  ],
+  "category": "multimedia",
+  "assetFilter": "^OBS-Studio-[0-9.]+-Windows-(?:x64|arm64)\\.zip$",
+  "installType": "portable",
+  "executable": "bin/64bit/obs64.exe",
+  "signers": [
+    {
+      "cn": "OBS Project, LLC",
+      "o": "OBS Project, LLC"
+    }
+  ]
+}
