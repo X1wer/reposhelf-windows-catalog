@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "catalogSerial": 1,
-  "generatedAt": "2026-12-21T18:59:16Z",
-  "expiresAt": "2027-03-21T18:59:16Z",
+  "catalogSerial": 2,
+  "generatedAt": "2026-12-22T07:06:46Z",
+  "expiresAt": "2027-03-22T07:06:46Z",
   "apps": [
     {
       "id": "notepad-plus-plus",
@@ -40,6 +40,35 @@
         }
       ],
       "iconSha256": "b962ec51ee4bf0d2ff27fd438f6d650bc60170f6c6d015db731fd3297d9b3c44"
+    },
+    {
+      "id": "videoeditor",
+      "name": "VideoEditor",
+      "source": {
+        "provider": "github",
+        "repository": "X1wer/VideoEditor",
+        "repositoryId": 1506715054
+      },
+      "summary": {
+        "en": "Cut and combine videos on several tracks, adjust the sound, then save the result as a new video file.",
+        "hu": "Videók vágása és összeállítása több sávon, hangerő-állítással; a kész videó új fájlba kerül."
+      },
+      "keywords": [
+        "video editor",
+        "video cutting",
+        "timeline",
+        "mp4",
+        "videóvágó",
+        "videószerkesztő",
+        "vágás",
+        "idővonal",
+        "film"
+      ],
+      "category": "multimedia",
+      "assetFilter": "^VideoEditor-[0-9.]+-Windows-x64-portable\\.zip$",
+      "installType": "portable",
+      "executable": "VideoEditor.exe",
+      "iconSha256": "d32ce7628f3df9e56c5494fa7203ec53b013c9edfce86995df26dc218d662125"
     },
     {
       "id": "ytdlp-studio",

@@ -1,0 +1,28 @@
+{
+  "id": "videoeditor",
+  "name": "VideoEditor",
+  "source": {
+    "provider": "github",
+    "repository": "X1wer/VideoEditor",
+    "repositoryId": 1506715054
+  },
+  "summary": {
+    "en": "Cut and combine videos on several tracks, adjust the sound, then save the result as a new video file.",
+    "hu": "Videók vágása és összeállítása több sávon, hangerő-állítással; a kész videó új fájlba kerül."
+  },
+  "keywords": [
+    "video editor",
+    "video cutting",
+    "timeline",
+    "mp4",
+    "videóvágó",
+    "videószerkesztő",
+    "vágás",
+    "idővonal",
+    "film"
+  ],
+  "category": "multimedia",
+  "assetFilter": "^VideoEditor-[0-9.]+-Windows-x64-portable\\.zip$",
+  "installType": "portable",
+  "executable": "VideoEditor.exe"
+}
