@@ -1,0 +1,31 @@
+{
+  "id": "gepkalauz",
+  "name": "Gépkalauz",
+  "source": {
+    "provider": "github",
+    "repository": "X1wer/Gepkalauz",
+    "repositoryId": 1507685406
+  },
+  "summary": {
+    "en": "Shows what is inside the computer: processor, memory, graphics card, disks, in large letters.",
+    "hu": "Megmutatja, mi van a számítógépben: processzor, memória, videokártya, lemezek, nagy betűkkel."
+  },
+  "keywords": [
+    "system information",
+    "system info",
+    "hardware",
+    "specs",
+    "speccy",
+    "pc guide",
+    "rendszerinformáció",
+    "hardver",
+    "processzor",
+    "memória",
+    "videokártya",
+    "lemez"
+  ],
+  "category": "utilities",
+  "assetFilter": "^Gepkalauz-[0-9.]+-Windows-x64-portable\\.zip$",
+  "installType": "portable",
+  "executable": "Gepkalauz.exe"
+}

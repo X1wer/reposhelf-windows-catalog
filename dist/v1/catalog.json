@@ -1,10 +1,42 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "catalogSerial": 4,
-  "generatedAt": "2026-12-22T19:11:25Z",
-  "expiresAt": "2027-03-22T19:11:25Z",
+  "catalogSerial": 5,
+  "generatedAt": "2026-12-22T20:55:53Z",
+  "expiresAt": "2027-03-22T20:55:53Z",
   "apps": [
+    {
+      "id": "gepkalauz",
+      "name": "Gépkalauz",
+      "source": {
+        "provider": "github",
+        "repository": "X1wer/Gepkalauz",
+        "repositoryId": 1507685406
+      },
+      "summary": {
+        "en": "Shows what is inside the computer: processor, memory, graphics card, disks, in large letters.",
+        "hu": "Megmutatja, mi van a számítógépben: processzor, memória, videokártya, lemezek, nagy betűkkel."
+      },
+      "keywords": [
+        "system information",
+        "system info",
+        "hardware",
+        "specs",
+        "speccy",
+        "pc guide",
+        "rendszerinformáció",
+        "hardver",
+        "processzor",
+        "memória",
+        "videokártya",
+        "lemez"
+      ],
+      "category": "utilities",
+      "assetFilter": "^Gepkalauz-[0-9.]+-Windows-x64-portable\\.zip$",
+      "installType": "portable",
+      "executable": "Gepkalauz.exe",
+      "iconSha256": "e418a344f416777b20b9fbbe3cd8bbef616e2c33cc92bd46975ebc2a4390a45e"
+    },
     {
       "id": "notepad-plus-plus",
       "name": "Notepad++",
