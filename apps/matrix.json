@@ -1,0 +1,35 @@
+{
+  "id": "matrix",
+  "name": "Mátrix",
+  "source": {
+    "provider": "github",
+    "repository": "X1wer/Matrix",
+    "repositoryId": 1509657828
+  },
+  "summary": {
+    "en": "Spreadsheet with large letters: opens, edits and saves Excel files, with formulas, charts and lists.",
+    "hu": "Táblázatkezelő nagy betűkkel: megnyitja, szerkeszti és menti az Excel-fájlokat, képletekkel, diagramokkal."
+  },
+  "keywords": [
+    "spreadsheet",
+    "excel",
+    "xlsx",
+    "csv",
+    "table",
+    "formula",
+    "chart",
+    "pivot table",
+    "budget",
+    "táblázatkezelő",
+    "táblázat",
+    "képlet",
+    "diagram",
+    "kimutatás",
+    "költségvetés",
+    "nyilvántartás"
+  ],
+  "category": "productivity",
+  "assetFilter": "^Matrix-[0-9.]+-Windows-x64-portable\\.zip$",
+  "installType": "portable",
+  "executable": "Matrix.exe"
+}

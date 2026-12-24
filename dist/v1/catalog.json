@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "platform": "windows",
-  "catalogSerial": 5,
-  "generatedAt": "2026-12-22T20:55:53Z",
-  "expiresAt": "2027-03-22T20:55:53Z",
+  "catalogSerial": 6,
+  "generatedAt": "2026-12-24T05:31:43Z",
+  "expiresAt": "2027-03-24T05:31:43Z",
   "apps": [
     {
       "id": "gepkalauz",
@@ -36,6 +36,42 @@
       "installType": "portable",
       "executable": "Gepkalauz.exe",
       "iconSha256": "e418a344f416777b20b9fbbe3cd8bbef616e2c33cc92bd46975ebc2a4390a45e"
+    },
+    {
+      "id": "matrix",
+      "name": "Mátrix",
+      "source": {
+        "provider": "github",
+        "repository": "X1wer/Matrix",
+        "repositoryId": 1509657828
+      },
+      "summary": {
+        "en": "Spreadsheet with large letters: opens, edits and saves Excel files, with formulas, charts and lists.",
+        "hu": "Táblázatkezelő nagy betűkkel: megnyitja, szerkeszti és menti az Excel-fájlokat, képletekkel, diagramokkal."
+      },
+      "keywords": [
+        "spreadsheet",
+        "excel",
+        "xlsx",
+        "csv",
+        "table",
+        "formula",
+        "chart",
+        "pivot table",
+        "budget",
+        "táblázatkezelő",
+        "táblázat",
+        "képlet",
+        "diagram",
+        "kimutatás",
+        "költségvetés",
+        "nyilvántartás"
+      ],
+      "category": "productivity",
+      "assetFilter": "^Matrix-[0-9.]+-Windows-x64-portable\\.zip$",
+      "installType": "portable",
+      "executable": "Matrix.exe",
+      "iconSha256": "328526d33147c5745d9b28892392031fe295d780875d2e11f27f9bd0bc68fc07"
     },
     {
       "id": "notepad-plus-plus",
